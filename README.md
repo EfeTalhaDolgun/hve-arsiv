@@ -66,9 +66,7 @@ Dersler haftalık klasör ağacında gezilir, başlıklar Obsidian'ın Outline p
 Görseller standart Markdown ile bağlı olduğundan yazının içinde görünür, `Rehber.pdf` dosyaları Obsidian'ın
 kendi PDF görüntüleyicisinde açılır. Kod dışındaki `<platform>` gibi yer tutucular kaçışlandığı için kaybolmaz.
 
-<!-- Ekran görüntüsü eklenince alttaki satırın yorumunu kaldır:
-<p align="center"><img src="docs/screenshot.png" width="820" alt="Arşivin Obsidian'da görünümü"></p>
--->
+<p align="center"><img src="docs/screenshot.png" width="820" alt="Arşivin Obsidian'da görünümü: haftalık klasör ağacı, ders içeriği ve başlıklar paneli"></p>
 
 ## Kurulum
 

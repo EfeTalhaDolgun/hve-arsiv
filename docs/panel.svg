@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="472" viewBox="0 0 380 472" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">HVE Arşiv paneli</title>
+  <desc id="d">Koyu lacivert kart: başlıkta ikon, ad ve sürüm; ilerleme çubuğu; ayar anahtarları; sarı kenarlıklı ortam bekleme kutusu.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a33"/><stop offset="1" stop-color="#0a1222"/></linearGradient>
+    <linearGradient id="prog" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#020617" flood-opacity=".6"/></filter>
+    <clipPath id="clip"><rect x="20" y="16" width="340" height="436" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .ring { animation: pulse 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0% { opacity: .55; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ring { animation: none; opacity: .25; } }
+  </style>
+
+  <!-- zemin -->
+  <rect width="380" height="472" rx="18" fill="#0b1020"/>
+
+  <!-- kart -->
+  <rect x="20" y="16" width="340" height="436" rx="14" fill="url(#card)" stroke="#1f2d4d" filter="url(#sh)"/>
+  <g clip-path="url(#clip)">
+    <!-- başlık -->
+    <rect x="34" y="28" width="28" height="28" rx="8" fill="#12304f"/>
+    <g transform="translate(38 32) scale(.8333)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>
+    </g>
+    <text x="72" y="47" font-size="14" font-weight="700" fill="#e2e8f0">HVE Arşiv</text>
+    <rect x="140" y="33" width="52" height="18" rx="9" fill="#12304f"/>
+    <text x="166" y="46" font-size="11" font-weight="600" fill="#7dd3fc" text-anchor="middle">v0.5.2</text>
+    <path d="M336 46l6-6 6 6" fill="none" stroke="#8b9bb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="64" width="340" height="3" fill="#14213d"/>
+    <rect x="20" y="64" width="197" height="3" fill="url(#prog)"/>
+  </g>
+
+  <!-- düğmeler -->
+  <rect x="32" y="80" width="132" height="32" rx="8" fill="url(#btn)" opacity=".55"/>
+  <text x="98" y="101" font-size="13" font-weight="600" fill="#fff" text-anchor="middle" opacity=".7">Arşivle (.zip)</text>
+  <rect x="172" y="80" width="150" height="32" rx="8" fill="#b91c1c"/>
+  <text x="247" y="101" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">⏹ Durdur ve kaydet</text>
+
+  <!-- ayarlar -->
+  <line x1="32" y1="124" x2="348" y2="124" stroke="#1a2745"/>
+  <g font-size="13" fill="#cbd5e1">
+    <text x="32" y="145">Görselleri de indir</text>
+    <text x="32" y="175">Lab dosyalarını da indir (.pcap vb.)</text>
+    <text x="32" y="205">Alıştırmalarda ortamı bekle, rehberi al</text>
+    <text x="32" y="235">Tek rehber indirirken konum sor</text>
+  </g>
+  <g>
+    <rect x="316" y="132" width="32" height="18" rx="9" fill="#0ea5e9"/><circle cx="339" cy="141" r="7" fill="#e2e8f0"/>
+    <rect x="316" y="162" width="32" height="18" rx="9" fill="#0ea5e9"/><circle cx="339" cy="171" r="7" fill="#e2e8f0"/>
+    <rect x="316" y="192" width="32" height="18" rx="9" fill="#0ea5e9"/><circle cx="339" cy="201" r="7" fill="#e2e8f0"/>
+    <rect x="316" y="222" width="32" height="18" rx="9" fill="#2a3a5e"/><circle cx="325" cy="231" r="7" fill="#e2e8f0"/>
+  </g>
+
+  <!-- ilerleme -->
+  <text x="32" y="266" font-size="12" fill="#8b9bb8">7 / 12</text>
+  <text x="348" y="266" font-size="12" fill="#8b9bb8" text-anchor="end">%58</text>
+  <rect x="32" y="272" width="316" height="8" rx="4" fill="#14213d"/>
+  <rect x="32" y="272" width="183" height="8" rx="4" fill="url(#prog)"/>
+
+  <!-- ortam bekleme kutusu -->
+  <rect class="ring" x="30" y="292" width="320" height="146" rx="12" fill="none" stroke="#f59e0b" stroke-width="6"/>
+  <rect x="32" y="294" width="316" height="142" rx="10" fill="#1d1a14" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="32" y="294" width="316" height="142" rx="10" fill="#f59e0b" opacity=".08"/>
+  <rect x="44" y="306" width="62" height="20" rx="10" fill="#4a3412"/>
+  <text x="75" y="320" font-size="12" font-weight="600" fill="#fbbf24" text-anchor="middle">3. Hafta</text>
+  <text x="116" y="321" font-size="14" font-weight="700" fill="#f59e0b">→</text>
+  <text x="136" y="321" font-size="14" font-weight="700" fill="#fde68a">Arrow</text>
+  <g font-size="12" fill="#fcd9a0">
+    <text x="44" y="345">Bu alıştırmanın rehberi için ortamı</text>
+    <text x="44" y="361">başlatman gerekiyor. Ortam açılınca</text>
+    <text x="44" y="377">otomatik devam ederim.</text>
+  </g>
+  <rect x="44" y="391" width="132" height="32" rx="8" fill="url(#btn)"/>
+  <text x="110" y="412" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">↗ Alıştırmayı aç</text>
+  <rect x="184" y="391" width="56" height="32" rx="8" fill="#2a3a5e"/>
+  <text x="212" y="412" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Atla</text>
+</svg>

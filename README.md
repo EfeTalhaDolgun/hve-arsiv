@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="docs/panel.svg" width="380" alt="HVE Arşiv paneli: ilerleme çubuğu, ayar anahtarları ve ortam bekleme uyarısı">
+</p>
+
+<p align="center">
   <img src="extension/icons/icon-128.png" width="96" alt="HVE Arşiv">
 </p>
 
@@ -10,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/EfeTalhaDolgun/hve-arsiv/releases/latest"><img alt="Sürüm" src="https://img.shields.io/github/v/release/EfeTalhaDolgun/hve-arsiv?label=s%C3%BCr%C3%BCm&color=0ea5e9"></a>
   <img alt="Firefox" src="https://img.shields.io/badge/Firefox%20%2F%20Zen-121%2B-FF7139?logo=firefoxbrowser&logoColor=white">
   <img alt="Chrome" src="https://img.shields.io/badge/Chrome%20%2F%20Edge%20%2F%20Brave-MV3-4285F4?logo=googlechrome&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-MIT-green">
@@ -54,6 +59,17 @@ Hackviser-Arsiv-2026-12-07.zip
                 └── Rehber.pdf              ← write-up (ortam açıkken)
 ```
 
+### Obsidian'da nasıl görünür
+
+Zip'i çıkarıp `Hackviser/` klasörünü Obsidian'da **Open folder as vault** ile aç; `_İçindekiler.md` giriş noktasıdır.
+Dersler haftalık klasör ağacında gezilir, başlıklar Obsidian'ın Outline panelinde tek ve düzgün seviyede çıkar.
+Görseller standart Markdown ile bağlı olduğundan yazının içinde görünür, `Rehber.pdf` dosyaları Obsidian'ın
+kendi PDF görüntüleyicisinde açılır. Kod dışındaki `<platform>` gibi yer tutucular kaçışlandığı için kaybolmaz.
+
+<!-- Ekran görüntüsü eklenince alttaki satırın yorumunu kaldır:
+<p align="center"><img src="docs/screenshot.png" width="820" alt="Arşivin Obsidian'da görünümü"></p>
+-->
+
 ## Kurulum
 
 [Releases](../../releases) sayfasından son `hve-arsiv-x.y.z.zip` dosyasını indirip bir klasöre çıkar.
@@ -65,6 +81,7 @@ Hackviser-Arsiv-2026-12-07.zip
 2. **Load Temporary Add-on…** → çıkardığın klasördeki `manifest.json` dosyasını seç.
 
 > Geçici kurulum tarayıcı kapanınca silinir. Kalıcı kurulum için imzalı `.xpi` sürümü hazırlanıyor.
+
 </details>
 
 <details>
@@ -73,6 +90,7 @@ Hackviser-Arsiv-2026-12-07.zip
 1. `chrome://extensions` (Edge: `edge://extensions`) adresine git.
 2. Sağ üstten **Geliştirici modu**nu aç.
 3. **Paketlenmemiş öğe yükle** → çıkardığın klasörü seç.
+
 </details>
 
 ## Kullanım
@@ -81,7 +99,7 @@ Hackviser-Arsiv-2026-12-07.zip
 2. Sol alttaki panelden **📚 Arşivle (.zip)**'e bas.
 3. Eklenti haftaları sırayla gezer. Eğitim ve laboratuvarları kendisi alır.
 4. Sanal makineli bir alıştırmaya gelince durur ve hangisinde olduğunu yazar
-   (ör. *3. Hafta → Arrow*). **↗ Alıştırmayı aç** ile yeni sekmede aç, **Ortamı başlat**'a bas.
+   (ör. _3. Hafta → Arrow_). **↗ Alıştırmayı aç** ile yeni sekmede aç, **Ortamı başlat**'a bas.
    Ortam açılınca eklenti rehber PDF'ini alıp kendiliğinden devam eder.
    İstemediğin alıştırmayı **Atla**, yarıda bırakmak için **⏹ Durdur ve kaydet**.
 5. Sonunda her şey tek zip olarak iner; kaydedeceğin yeri seçersin.
@@ -109,14 +127,14 @@ tarayıcının **WebCrypto** API'si ile uyguluyor:
   │ ◄────────────────────────────────────── │   AES-GCM(JSON, aad="response:<n>")
 ```
 
-| Dosya | Görev |
-|---|---|
+| Dosya                                      | Görev                                                          |
+| ------------------------------------------ | -------------------------------------------------------------- |
 | [`hve-client.js`](extension/hve-client.js) | API istemcisi: istekleri sayfadan oturum çerezleriyle gönderir |
-| [`crypto-bg.js`](extension/crypto-bg.js) | Anahtar değişimi, mühürleme ve çözme (arka planda, WebCrypto) |
-| [`markdown.js`](extension/markdown.js) | API verisini Markdown'a çevirme, dosya adı temizleme |
-| [`zip.js`](extension/zip.js) | Bağımlılıksız ZIP oluşturucu (UTF-8 dosya adları) |
-| [`content.js`](extension/content.js) | Panel, toplu arşivleme, "Rehberi aç" yakalama |
-| [`background.js`](extension/background.js) | `downloads` API ile kaydetme |
+| [`crypto-bg.js`](extension/crypto-bg.js)   | Anahtar değişimi, mühürleme ve çözme (arka planda, WebCrypto)  |
+| [`markdown.js`](extension/markdown.js)     | API verisini Markdown'a çevirme, dosya adı temizleme           |
+| [`zip.js`](extension/zip.js)               | Bağımlılıksız ZIP oluşturucu (UTF-8 dosya adları)              |
+| [`content.js`](extension/content.js)       | Panel, toplu arşivleme, "Rehberi aç" yakalama                  |
+| [`background.js`](extension/background.js) | `downloads` API ile kaydetme                                   |
 
 Kullanılan uç noktalar: `/api/me/assignments` (haftalar) ve `/api/contents/{id}` (içerik ve sorular).
 

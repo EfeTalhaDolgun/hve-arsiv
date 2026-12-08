@@ -33,7 +33,7 @@ Arşivin başındaki `_İçindekiler.md` dosyası, yapay zekâ araçlarının ya
 - 📚 **Sıralı arşiv:** Tüm haftalar tek `.zip` dosyasında. Nereye kaydedileceğini sen seçersin.
 - 🗂️ **Haftalık klasörler:** Eğitimler ve sınavlar (lab/alıştırma) ayrı klasörlerde.
 - 🖼️ **Görseller:** Dersteki görseller indirilip standart Markdown'a bağlanır (Obsidian'da görünür).
-- 📦 **Lab dosyaları:** Laboratuvarların .pcap gibi analiz dosyaları MD5 bilgisiyle iner.
+- 📦 **Lab dosyaları:** Laboratuvarların `.pcap` gibi analiz dosyaları MD5 bilgisiyle iner.
 - 📝 **Sorular:** Eğitim sonu sınavları (şıklarıyla) ve lab/alıştırma görevleri (puan ve cevap biçimiyle).
 - 📄 **Rehber PDF'leri:** Alıştırmalarda ortamı açmanı bekler, rehberi alıp zip'e ekler.
 - 🔒 **Sadece okur:** Eklenti yalnızca GET isteği atar, hesabında hiçbir şeyi değiştirmez. Sadece hesabının zaten erişebildiği içerik alınır.
